@@ -83,6 +83,8 @@ git clone https://github.com/nvim-lua/kickstart.nvim.git ~/.config/nvim
 **SSH Keys:**
 
 ```bash
+systemctl --user enable --now ssh-agent.socket
+
 chmod 600 id_ed25519 server_default rs2000
 chmod 644 id_ed25519.pub server_default.pub rs2000.pub
 ```
