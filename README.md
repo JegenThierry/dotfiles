@@ -12,7 +12,7 @@ This is a mix of gaming and development packages that I use on my machine.
 **Packages:**
 
 ```bash
-sudo pacman -S proton-mail-bin cachyos-gaming-meta vscodium mangohud steam flatpak gcc go git ripgrep fd unzip neovim luarocks fzf docker docker-compose curl 7zip shotwell thunderbird yt-dlp runc rclone mpv opencode zed
+sudo pacman -S proton-mail-bin cachyos-gaming-meta vscodium mangohud steam flatpak gcc go git ripgrep fd unzip neovim luarocks fzf docker docker-compose curl 7zip shotwell thunderbird yt-dlp runc rclone mpv opencode zed tree-sitter-cli ghostty
 ```
 
 Normally I would use `kitty` as my terminal emulator but during the setup of cachy os it installed alacritty with fish shell. So I am currently exploring that.
